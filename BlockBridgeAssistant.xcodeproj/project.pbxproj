@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		07710C562E5C3D8F0083E34E /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 07710C552E5C3D8F0083E34E /* WidgetKit.framework */; };
+		07710C582E5C3D8F0083E34E /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 07710C572E5C3D8F0083E34E /* SwiftUI.framework */; };
+		07710C692E5C3D900083E34E /* BBAExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 07710C532E5C3D8F0083E34E /* BBAExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		074273632E54D7E400F25E88 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,17 +27,62 @@
 			remoteGlobalIDString = 0742734F2E54D7E300F25E88;
 			remoteInfo = BlockBridgeAssistant;
 		};
+		07710C672E5C3D900083E34E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 074273482E54D7E300F25E88 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 07710C522E5C3D8F0083E34E;
+			remoteInfo = BBAExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		07710C6E2E5C3D900083E34E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				07710C692E5C3D900083E34E /* BBAExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		074273502E54D7E300F25E88 /* BlockBridgeAssistant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlockBridgeAssistant.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		074273622E54D7E400F25E88 /* BlockBridgeAssistantTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlockBridgeAssistantTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0742736C2E54D7E400F25E88 /* BlockBridgeAssistantUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlockBridgeAssistantUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		07710C532E5C3D8F0083E34E /* BBAExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BBAExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		07710C552E5C3D8F0083E34E /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		07710C572E5C3D8F0083E34E /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		07710C742E5C59BE0083E34E /* BBAExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BBAExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		07710C6A2E5C3D900083E34E /* Exceptions for "BBA" folder in "BBAExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 07710C522E5C3D8F0083E34E /* BBAExtension */;
+		};
+		07710C762E5C59E30083E34E /* Exceptions for "BlockBridgeAssistant" folder in "BlockBridgeAssistant" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 0742734F2E54D7E300F25E88 /* BlockBridgeAssistant */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		074273522E54D7E300F25E88 /* BlockBridgeAssistant */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				07710C762E5C59E30083E34E /* Exceptions for "BlockBridgeAssistant" folder in "BlockBridgeAssistant" target */,
+			);
 			path = BlockBridgeAssistant;
 			sourceTree = "<group>";
 		};
@@ -43,6 +94,14 @@
 		0742736F2E54D7E400F25E88 /* BlockBridgeAssistantUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = BlockBridgeAssistantUITests;
+			sourceTree = "<group>";
+		};
+		07710C592E5C3D8F0083E34E /* BBA */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				07710C6A2E5C3D900083E34E /* Exceptions for "BBA" folder in "BBAExtension" target */,
+			);
+			path = BBA;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,15 +128,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		07710C502E5C3D8F0083E34E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07710C582E5C3D8F0083E34E /* SwiftUI.framework in Frameworks */,
+				07710C562E5C3D8F0083E34E /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		074273472E54D7E300F25E88 = {
 			isa = PBXGroup;
 			children = (
+				07710C742E5C59BE0083E34E /* BBAExtension.entitlements */,
 				074273522E54D7E300F25E88 /* BlockBridgeAssistant */,
 				074273652E54D7E400F25E88 /* BlockBridgeAssistantTests */,
 				0742736F2E54D7E400F25E88 /* BlockBridgeAssistantUITests */,
+				07710C592E5C3D8F0083E34E /* BBA */,
+				07710C542E5C3D8F0083E34E /* Frameworks */,
 				074273512E54D7E300F25E88 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +159,18 @@
 				074273502E54D7E300F25E88 /* BlockBridgeAssistant.app */,
 				074273622E54D7E400F25E88 /* BlockBridgeAssistantTests.xctest */,
 				0742736C2E54D7E400F25E88 /* BlockBridgeAssistantUITests.xctest */,
+				07710C532E5C3D8F0083E34E /* BBAExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		07710C542E5C3D8F0083E34E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				07710C552E5C3D8F0083E34E /* WidgetKit.framework */,
+				07710C572E5C3D8F0083E34E /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +183,12 @@
 				0742734C2E54D7E300F25E88 /* Sources */,
 				0742734D2E54D7E300F25E88 /* Frameworks */,
 				0742734E2E54D7E300F25E88 /* Resources */,
+				07710C6E2E5C3D900083E34E /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				07710C682E5C3D900083E34E /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				074273522E54D7E300F25E88 /* BlockBridgeAssistant */,
@@ -163,6 +246,28 @@
 			productReference = 0742736C2E54D7E400F25E88 /* BlockBridgeAssistantUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		07710C522E5C3D8F0083E34E /* BBAExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07710C6B2E5C3D900083E34E /* Build configuration list for PBXNativeTarget "BBAExtension" */;
+			buildPhases = (
+				07710C4F2E5C3D8F0083E34E /* Sources */,
+				07710C502E5C3D8F0083E34E /* Frameworks */,
+				07710C512E5C3D8F0083E34E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				07710C592E5C3D8F0083E34E /* BBA */,
+			);
+			name = BBAExtension;
+			packageProductDependencies = (
+			);
+			productName = BBAExtension;
+			productReference = 07710C532E5C3D8F0083E34E /* BBAExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +289,9 @@
 						CreatedOnToolsVersion = 16.2;
 						TestTargetID = 0742734F2E54D7E300F25E88;
 					};
+					07710C522E5C3D8F0083E34E = {
+						CreatedOnToolsVersion = 16.2;
+					};
 				};
 			};
 			buildConfigurationList = 0742734B2E54D7E300F25E88 /* Build configuration list for PBXProject "BlockBridgeAssistant" */;
@@ -203,6 +311,7 @@
 				0742734F2E54D7E300F25E88 /* BlockBridgeAssistant */,
 				074273612E54D7E400F25E88 /* BlockBridgeAssistantTests */,
 				0742736B2E54D7E400F25E88 /* BlockBridgeAssistantUITests */,
+				07710C522E5C3D8F0083E34E /* BBAExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +332,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		0742736A2E54D7E400F25E88 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		07710C512E5C3D8F0083E34E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +369,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		07710C4F2E5C3D8F0083E34E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +388,11 @@
 			isa = PBXTargetDependency;
 			target = 0742734F2E54D7E300F25E88 /* BlockBridgeAssistant */;
 			targetProxy = 0742736D2E54D7E400F25E88 /* PBXContainerItemProxy */;
+		};
+		07710C682E5C3D900083E34E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 07710C522E5C3D8F0083E34E /* BBAExtension */;
+			targetProxy = 07710C672E5C3D900083E34E /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -393,17 +521,26 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = BlockBridgeAssistant/BlockBridgeAssistant.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"BlockBridgeAssistant/Preview Content\"";
 				DEVELOPMENT_TEAM = VYZ46YG6K8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BlockBridgeAssistant/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "堵桥助手";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKSupportsLiveActivityLaunchAttributeTypes = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -422,17 +559,26 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = BlockBridgeAssistant/BlockBridgeAssistant.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"BlockBridgeAssistant/Preview Content\"";
 				DEVELOPMENT_TEAM = VYZ46YG6K8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BlockBridgeAssistant/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "堵桥助手";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKSupportsLiveActivityLaunchAttributeTypes = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -518,6 +664,66 @@
 			};
 			name = Release;
 		};
+		07710C6C2E5C3D900083E34E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = BBAExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VYZ46YG6K8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BBA/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BBA;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = PrelinaMontelli.BlockBridgeAssistant.BBA;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		07710C6D2E5C3D900083E34E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = BBAExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VYZ46YG6K8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BBA/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BBA;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = PrelinaMontelli.BlockBridgeAssistant.BBA;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -553,6 +759,15 @@
 			buildConfigurations = (
 				0742737D2E54D7E400F25E88 /* Debug */,
 				0742737E2E54D7E400F25E88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		07710C6B2E5C3D900083E34E /* Build configuration list for PBXNativeTarget "BBAExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				07710C6C2E5C3D900083E34E /* Debug */,
+				07710C6D2E5C3D900083E34E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
